@@ -107,6 +107,8 @@ Maintainer: [Jaemin Cho](https://github.com/j-min/)
 - Chosun Archive [[link](http://srchdb1.chosun.com/pdf/i_archive/)]
 - Naver sentiment movie corpus [[link](https://github.com/e9t/nsmc/)]
 - sci-news-sum-kr-50 [[link](https://github.com/theeluwin/sci-news-sum-kr-50)]
+- **MiniLex / wellsa-ai** — Korean lawdata 7 corpora (397K+ docs, MIT, daily cron) [[demo](https://minilex.wellsa.ai)] [[HF](https://huggingface.co/wellsa-ai)] [[GitHub](https://github.com/wellsa-ai)]
+  - law-kr (5,589 statutes), regulate-kr (10,765 admin rules), precedent-kr (171,014 precedents), interpretation-kr (8,728 interpretations), constitution-kr (38,092 const. decisions), localrule-kr (159,910 local ordinances), treaty-kr (6,907 treaties)
 
 
 ## 3. Blogs / Slides / Researchers
